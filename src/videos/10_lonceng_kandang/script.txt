@@ -1,0 +1,25 @@
+LONCENG KANDANG YANG BUNYI SENDIRI — naskah final (video stok #6, dibuat Al sendiri atas instruksi L)
+111 kata, 9 shot, 48,85 detik @2,27 kata/detik (1466 frame @30 fps)
+Pemeran: rancher (Pak Darno, pemeran utama BARU), youngwoman (Sari, anak Pak Darno), youngman (tetangga), oldman (Kakek), shopper2 (pembeli susu). Set: peternakan (KampungWorld, papan "PETERNAKAN" + "RUMAH").
+Prop hero: lonceng kandang (kuningan, di tiang + tali). Pendukung: tiang lonceng, jam dinding 17:00, papan tally "LONCENG BERBUNYI", kambing berwajah + kawanan, tumpukan jerami, ember susu, papan "SUSU SEGAR".
+Waktu: sore golden 17:00 (hook-bukti) -> malam gudang golden (selidik) -> kilas balik day siang (temu) -> sore golden besok (penjelasan + end).
+Ritme: gaya B hard-cut, cut tepat pada kata/bunyi lonceng + whip saat reveal kambing menanduk. Suara: ditunda (perintah L) — rencana suara C (pria paruh baya, cocok peternak), diputuskan saat suara dibuat.
+
+[hook]
+Lonceng kandang ini berbunyi sendiri, setiap sore jam lima tepat.
+[tokoh]
+Pak Darno memeriksa tali lonceng itu. Tidak ada yang menarik, talinya utuh.
+[korban1]
+Sari menghitung jarinya. Tiga minggu, jam lima tepat, tidak pernah meleset.
+[korban2]
+Tetangga itu tertawa. Pasti angin, atau talinya longgar, katanya.
+[bukti]
+Kakek memeriksa tali itu. Tali kencang, angin sore tidak cukup kuat.
+[selidik]
+Pembeli susu itu mengintai dari balik gudang jerami sampai malam. Pak Darno tidak pernah menyentuh lonceng.
+[temu]
+Ternyata seharian kambing itu menanduk tiang kandang. Tandukannya menggoyang tiang, tali tertarik, lonceng pun berbunyi.
+[penjelasan]
+Lonceng itu bukan berbunyi sendiri. Kambing yang membunyikannya, karena lonceng artinya waktu makan.
+[end]
+Besok sorenya Pak Darno menarik sendiri tali lonceng itu, dan kambing yang datang padanya.
